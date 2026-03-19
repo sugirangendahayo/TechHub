@@ -1,10 +1,6 @@
 # Environment variables
-.env
-.env.local
-.env.production
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -20,3 +16,9 @@ logs/
 # Temporary files
 tmp/
 temp/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
